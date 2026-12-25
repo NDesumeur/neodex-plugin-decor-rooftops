@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.decorrooftops",
   "repo": "NDesumeur/neodex-plugin-decor-rooftops",
-  "version": "1.0.0",
-  "sha256": "c8339a357b9a15b5ee2962b586612286759a71c5567d8c885010043d65d0fe04",
-  "approvedAt": "2026-11-22T19:05:25.698Z",
+  "version": "1.1.0",
+  "sha256": "b861dd1562fc3d0ed75c78266e2cdc09fd31d22acc04c067b5df8abdbda3ffe3",
+  "approvedAt": "2026-12-25T02:28:42.144Z",
   "neobase": ">=4.1.0",
-  "signature": "yggAnFls/66wIMGm7xbUYbbKat24xRfbAZrRZ+6wMJ19+1nL26IE5DJAe2BQTOGEYCZiLF43TjgYLVek5gYTBg=="
+  "signature": "aTYirJPdc8DUd+1zASmHB65xcN2CpkX1/vtl2OipeAz6kwRVQlfyP0TTbugfbtcbiJu7Ojfjo+2gobNGonKqBw=="
 }
